@@ -15,7 +15,7 @@
 * **Funnels.**
     * Older: Many funnels, straight shape.
     * Newer: Fewer funnels (1-2), raked or with funnel cap.
-    * Behind fore mast or aft mast.
+    * Between masts or after both masts.
 * **Superstructure.**
     * Fore mast and aft mast. Core structure with decks overlaid.
     * Superstructure decks can be randomly generated according to some predefined processes.
