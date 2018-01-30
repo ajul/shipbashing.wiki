@@ -5,17 +5,22 @@
 
 ## Options
 
+* **Length.** Probably 1 pixel = 1 m.
 * **Bow shape.** Straight <-> "Atlantic" with raked stem and sloped forecastle. Maybe just a function of newness?
 * **Main battery configuration.**
-    * I think almost all ships (in particular, all capital ships) had an all-centerline main battery by 1936. There are some exceptions (e.g. HMS *Emerald*), but these may be few enough to ignore. 
-    * HMS *Agincourt* was scrapped in 1924, so a maximum of 6 centerline turrets (e.g. *Fusō*-class).
-    * Turret priorities: Alternating fore (the conventional), alternating aft, all-forward.
-    * Maximum superfiring level. Though AFAIK only the *Atlanta*-class had supersuperfiring turrets.
-    * Some sort of control for whether there are midships turrets.
-* **Turret design.** Some mixed turrets going on, e.g. *King George V*. They look the same from the side at least.
+    * I think almost all ships (in particular, all capital ships) had an all-centerline main battery by 1936. There are some exceptions (e.g. HMS *Emerald*), but these may be few enough to ignore. This leaves ABC-PQ-XYZ as possible turret locations.
+    * Superfiring option for inner turrets. AFAIK only *Atlanta* had supersuperfiring main battery.
+    * Neutral position for inner turrets?
+    * Guns per turret. Some mixed turrets going on, e.g. *King George V*. They look the same from the side at least.
 * **Funnels.**
     * Older: Many funnels, straight shape.
     * Newer: Fewer funnels (1-2), raked or with funnel cap.
+    * Behind fore mast or aft mast.
+* **Superstructure.**
+    * Fore mast and aft mast. Core structure with decks overlaid.
+    * Superstructure decks can be randomly generated according to some predefined processes.
+* **Camo**
+    * Superstructure and hull can be the same or independent.
 
 ## Parts needed
 
