@@ -19,7 +19,7 @@
 * **Superstructure.**
     * Fore mast and aft mast. Core structure with decks overlaid.
     * Superstructure decks can be randomly generated according to some predefined processes.
-* **Camo**
+* **Camo.**
     * Superstructure and hull can be the same or independent.
 
 ## Parts needed
