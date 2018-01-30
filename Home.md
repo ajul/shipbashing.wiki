@@ -17,6 +17,8 @@
 
 ## Parts needed
 
+Layout might be nation-dependent.
+
 ### Custom
 
 Likely have the user input high-resolution and scale down.
@@ -31,15 +33,12 @@ Likely have the user input high-resolution and scale down.
 * Crane.
 * Flag.
 * Boats.
-* Mast.
+* Masts and poles.
 * Camo (overlay).
 
 ### Standardized
 
-Layout might be nation-dependent.
-
 * Gun.
-* Pole.
 * Superstructure deck.
 * Fire director.
 * Portholes (mostly on older ships).
