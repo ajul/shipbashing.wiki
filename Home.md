@@ -6,7 +6,7 @@
 
 ## Parts needed
 
-Likely have the under input high-resolution and scale down.
+Likely have the user input high-resolution and scale down.
 
 * Gunhouse
 * Gun
