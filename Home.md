@@ -18,7 +18,10 @@
     * Between masts or after both masts.
 * **Superstructure.**
     * Fore mast and aft mast. Core structure with decks overlaid.
-    * Superstructure decks can be randomly generated according to some predefined processes, taking into account secondaries etc.
+    * Superstructure decks can be randomly generated according to some predefined processes, taking into account extra components.
+* **Components.**
+    * Manually placed: aircraft catapult.
+    * Automatically placed: secondaries/AA, radar, rangefinders, wires. 
 * **Camo.**
     * Superstructure and hull can be the same or independent.
 
