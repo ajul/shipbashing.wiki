@@ -1,3 +1,5 @@
+* [[Rendering strategy]]
+
 ## Overview
 
 * Option to generate random superstructure.
