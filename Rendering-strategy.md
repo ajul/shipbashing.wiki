@@ -5,5 +5,7 @@
 ## Current strategy
 
 * Render to texture whenever something changes.
+    * Disable camera.
+    * Call Render() manually.
 * Use low-level GL?
 * Just display that texture.
