@@ -7,5 +7,6 @@
 * Render to texture whenever something changes.
     * Disable camera.
     * Call Render() manually.
+    * Camera only sees the ship layer.
 * Use low-level GL?
 * Just display that texture.
