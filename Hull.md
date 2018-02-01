@@ -1,4 +1,4 @@
-Due to wide and continuous variation in hull shapes, this is one item that cannot be done using static images.
+This is hard to do using static images if we want continuously varying hull shapes.
 
 ## Parameters
 
