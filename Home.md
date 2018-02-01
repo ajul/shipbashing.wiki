@@ -8,7 +8,7 @@
 
 ## Options
 
-* **Length.** Probably 1 pixel = 1 m.
+* **Length.** 1 pixel = 1.5 m? Or some normalization involved.
 * **Bow shape.** Straight <-> "Atlantic" with raked stem and sloped forecastle. Maybe just a function of newness?
 * **Main battery configuration.**
     * I think almost all ships (in particular, all capital ships) had an all-centerline main battery by 1936. There are some exceptions (e.g. HMS *Emerald*), but these may be few enough to ignore. This leaves ABC-PQ-XYZ as possible turret locations.
