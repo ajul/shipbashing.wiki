@@ -1,18 +1,12 @@
 ## Overall
 
-* Z turret
-* Y turret
-* X turret
-* W turret
+* Up to 4 turrets
 * Aft structure
-* Q turret
+* 0-1 turret
 * Middle structure
-* P turret
+* 0-1 turret
 * Forward structure
-* D turret
-* C turret
-* B turret
-* A turret
+* Up to 4 turrets
 
 ## Levels
 
