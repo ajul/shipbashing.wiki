@@ -1,0 +1,11 @@
+* Z turret
+* Y turret
+* X turret
+* Aft structure
+* Q turret
+* Middle structure
+* P turret
+* Forward structure
+* C turret
+* B turret
+* A turret
