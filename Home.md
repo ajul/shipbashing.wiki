@@ -27,3 +27,5 @@ Minor components include AA guns, hull-mounted torpedo launchers, boats, radars,
 * Facing (fore/aft).
 * Superfiring (boolean). Determines whether the component is looking over the component in front of it. This may increase its height (by extending the base) and/or cause it to take up less horizontal space.
 * Superstructure level. Assumed to be continuous with the item in front or back. Gaps can be made using "null" placements.
+* Minimum length?
+* Flexible length?
