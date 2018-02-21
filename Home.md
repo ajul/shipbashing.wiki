@@ -6,21 +6,16 @@ Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
 ### Types
 
-Major:
-
 * Primary battery.
+* Secondary battery.
+* Tertiary battery.
 * Torpedo launcher.
 * Mainmast.
 * Mizzenmast.
 * Crane.
 * Aircraft.
-
-Minor:
-
-* Secondary battery.
-* Tertiary battery.
 * Radar.
-* Main battery director.
+* Primary battery director.
 * Secondary battery director.
 
 ### Properties
@@ -49,4 +44,5 @@ The size of a placement depends on the size of the component placed there.
 Side placements generated automatically.
 
 * Type.
+* Location.
 * Facing.
