@@ -4,8 +4,19 @@
 
 ### Major 
 
-Major components include turrets, masts, funnels, cranes, catapults. They consist of a fixed-height cap and a variable-height base (e.g. a barbette).
+Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
+Types:
+
+* Main battery turret.
+* Mainmast.
+* Mizzenmast.
+* Crane.
+* Aircraft.
+
+Properties: 
+
+Major components include turrets, masts, funnels, cranes, catapults. 
 * Total length (float). The amount of horizontal space the component takes up if *not* superfiring.
 * Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
 * Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
@@ -14,7 +25,15 @@ Major components include turrets, masts, funnels, cranes, catapults. They consis
 
 ### Minor
 
-Minor components include secondary/AA guns, hull-mounted torpedo launchers, boats, radars, rangefinders.
+Types:
+
+* Secondary.
+* Tertiary.
+* Radar.
+* Main battery director.
+* Secondary battery director.
+
+Properties:
 
 * Length (float).
 * Height (float).
