@@ -37,7 +37,7 @@ Minor:
 The size of a placement depends on the size of the component placed there.
 
 * Type. Determines what sort of component will be placed here.
-* Priority (int). Lower numbers will be activated first. Ties are broken randomly. 0-priority items will always be placed.
+* Priority (int). Lower numbers will be activated first. Ties are broken randomly.
 * Facing (fore/aft).
 * Superfiring (no/one/all). Determines whether the component is looking over the component(s) in front of it. This may increase its height (by extending the base) and/or cause it to take up less horizontal space.
 * Superstructure level. Assumed to be continuous with the item in front or back. Gaps can be made using "spacer" placements.
