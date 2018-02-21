@@ -7,7 +7,7 @@
 Major components include turrets, masts, funnels, cranes, catapults. They consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
 * Total length (float). The amount of horizontal space the component takes up if *not* superfiring.
-* Base length (float). The amount of horizontal space the component takes up if superfiring.
+* Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
 * Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
 * Cap height (float). How high the cap extends above the top of the base.
 * Top mount length (float). How long an item can be accommodated on top.
