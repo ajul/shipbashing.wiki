@@ -10,7 +10,7 @@ Major components include turrets, masts, funnels, cranes, catapults. They consis
 * Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
 * Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
 * Cap height (float). How high the cap extends above the top of the base.
-* Top mount length (float). How long an item can be accommodated on top.
+* Mounting points for minor components?
 
 ### Minor
 
