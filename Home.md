@@ -14,7 +14,7 @@ Major components include turrets, masts, funnels, cranes, catapults. They consis
 
 ### Minor
 
-Minor components include AA guns, hull-mounted torpedo launchers, boats, radars, rangefinders.
+Minor components include secondary/AA guns, hull-mounted torpedo launchers, boats, radars, rangefinders.
 
 * Length (float).
 * Height (float).
