@@ -30,6 +30,8 @@ Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
 ## Primary placement
 
+Up to two sets of placements: one centerline, and perhaps one side.
+
 The size of a placement depends on the size of the component placed there.
 
 * Type. Determines what sort of component will be placed here.
@@ -37,10 +39,10 @@ The size of a placement depends on the size of the component placed there.
 * Facing (fore/aft).
 * Superfiring (no/one/all). Determines whether the component is looking over the component(s) in front of it. This may increase its height (by extending the base) and/or cause it to take up less horizontal space.
 * Superstructure level. Assumed to be continuous with the item in front or back. Gaps can be made using "spacer" placements.
+* Allow side placements?
 * Minimum length.
 * Flexible length. Any excess remaining length will be distributed among all active placements with a flexible length.
 * Secondary placement(s).
-* Start/end side layer.
 
 ## Secondary placement
 
