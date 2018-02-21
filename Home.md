@@ -8,8 +8,8 @@ Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
 Major:
 
-* Main battery turret.
-* Centerline torpedo launcher.
+* Primary battery.
+* Torpedo launcher.
 * Mainmast.
 * Mizzenmast.
 * Crane.
@@ -17,8 +17,8 @@ Major:
 
 Minor:
 
-* Secondary.
-* Tertiary.
+* Secondary battery.
+* Tertiary battery.
 * Radar.
 * Main battery director.
 * Secondary battery director.
@@ -29,7 +29,8 @@ Minor:
 * Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
 * Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
 * Cap height (float). How high the cap extends above the top of the base.
-* Top mounts. Use special pixel color?
+* Allow top mount.
+* Allow side mount.
 
 ## Placement
 
