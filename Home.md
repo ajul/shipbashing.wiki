@@ -30,4 +30,4 @@ The size of a placement depends on the size of the major component placed there.
 * Superstructure level. Assumed to be continuous with the item in front or back. Gaps can be made using "spacer" placements.
 * Minimum length.
 * Flexible length. Any excess remaining length will be distributed among all active placements with a flexible length.
-* Top mounting points.
+* Top mounts.
