@@ -22,6 +22,8 @@ Minor components include secondary/AA guns, hull-mounted torpedo launchers, boat
 
 ## Placement
 
+The size of a placement depends on the size of the major component placed there.
+
 * Type. Determines what sort of component will be placed here.
 * Priority (int). Lower numbers will be activated first. Ties are broken randomly. 0-priority items will always be placed.
 * Facing (fore/aft).
