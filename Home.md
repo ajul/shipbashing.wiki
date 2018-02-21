@@ -2,30 +2,20 @@
 
 ## Component
 
-### Major 
-
 Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 
-Types:
+### Types
+
+Major:
 
 * Main battery turret.
+* Centerline torpedo launcher.
 * Mainmast.
 * Mizzenmast.
 * Crane.
 * Aircraft.
 
-Properties: 
-
-Major components include turrets, masts, funnels, cranes, catapults. 
-* Total length (float). The amount of horizontal space the component takes up if *not* superfiring.
-* Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
-* Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
-* Cap height (float). How high the cap extends above the top of the base.
-* Top mounts. Use special pixel color?
-
-### Minor
-
-Types:
+Minor:
 
 * Secondary.
 * Tertiary.
@@ -33,15 +23,17 @@ Types:
 * Main battery director.
 * Secondary battery director.
 
-Properties:
+### Properties
 
-* Length (float).
-* Height (float).
-* Placement. Top versus side.
+* Total length (float). The amount of horizontal space the component takes up if *not* superfiring.
+* Base length (float). The amount of horizontal space the component takes up if superfiring. Also represents the horizontal space taken up in the hull.
+* Superfiring clearance (float). How much higher this item has to be than the component in front when superfiring.
+* Cap height (float). How high the cap extends above the top of the base.
+* Top mounts. Use special pixel color?
 
 ## Placement
 
-The size of a placement depends on the size of the major component placed there.
+The size of a placement depends on the size of the component placed there.
 
 * Type. Determines what sort of component will be placed here.
 * Priority (int). Lower numbers will be activated first. Ties are broken randomly. 0-priority items will always be placed.
