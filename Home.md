@@ -32,7 +32,7 @@ Minor:
 * Allow top mount.
 * Allow side mount.
 
-## Placement
+## Primary placement
 
 The size of a placement depends on the size of the component placed there.
 
@@ -43,3 +43,10 @@ The size of a placement depends on the size of the component placed there.
 * Superstructure level. Assumed to be continuous with the item in front or back. Gaps can be made using "spacer" placements.
 * Minimum length.
 * Flexible length. Any excess remaining length will be distributed among all active placements with a flexible length.
+
+## Secondary top placement
+
+Side placements generated automatically.
+
+* Type.
+* Facing.
