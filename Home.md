@@ -17,6 +17,7 @@ Consist of a fixed-height cap and a variable-height base (e.g. a barbette).
 * Radar.
 * Primary battery director.
 * Secondary battery director.
+* Boat.
 
 ### Properties
 
