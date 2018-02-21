@@ -18,7 +18,7 @@ Minor components include AA guns, hull-mounted torpedo launchers, boats, radars,
 
 * Length (float).
 * Height (float).
-* Placement. Top versus side. Preferred/allowable placement height.
+* Placement. Top versus side.
 
 ## Placement
 
